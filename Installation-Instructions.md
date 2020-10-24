@@ -3,7 +3,7 @@
 To add board Community nRF52 board support, start Arduino and open the Preferences window (**File** > **Preferences**). Now copy and paste the following 2 URLs into the 'Additional Boards Manager URLs' input field:
 
 	https://www.adafruit.com/package_adafruit_index.json
-	https://raw.githubusercontent.com/jpconstantineau/Community_nRF52_Arduino/package_index/package_jpconstantineau_boards_index.json
+	https://github.com/jpconstantineau/Community_nRF52_Arduino/releases/latest/download/package_jpconstantineau_boards_index.json
 
 
 ![Location of Additional Boards Manager URL input field](https://github.com/sparkfun/Arduino_Boards/raw/master/prefs-arrow.png)
