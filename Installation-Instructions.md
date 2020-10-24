@@ -2,7 +2,9 @@
 
 To add board support for our products, start Arduino and open the Preferences window (**File** > **Preferences**). Now copy and paste the following URL into the 'Additional Boards Manager URLs' input field:
 
-	https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manager/package_sparkfun_index.json
+	https://www.adafruit.com/package_adafruit_index.json
+	https://raw.githubusercontent.com/jpconstantineau/Community_nRF52_Arduino/package_index/package_jpconstantineau_boards_index.json
+
 
 ![Location of Additional Boards Manager URL input field](https://github.com/sparkfun/Arduino_Boards/raw/master/prefs-arrow.png)
 
@@ -16,7 +18,7 @@ Open the Boards Manager window by selecting **Tools** > **Board**, scroll to the
 
 Click anywhere in the "Adafruit nrf52 boards" box, and click "Install". This is a large installation and will take a while.
 
-![Arduino SAMD Boards](manager-arrow.png)
+![Adafruit nRF52 Boards](https://cdn-learn.adafruit.com/assets/assets/000/039/907/large1024/microcontrollers_nRF52BSP.png)
 
 Now click anywhere in the "Community Add on Adafruit nrf52 boards" box, and click "Install". This is a small installation and will happen much faster.
 
