@@ -22,7 +22,7 @@ Click anywhere in the "Adafruit nrf52 boards" box, and click "Install". This is 
 
 Now click anywhere in the "Community Add on Adafruit nrf52 boards" box, and click "Install". This is a small installation and will happen much faster.
 
-![Community Add-on to Adafruit nRF52 Boards](manager-arrow2.png)
+![Community Add-on to Adafruit nRF52 Boards](img/install_steps_board_manager.png)
 
 You're now ready to use the Community Add-on to Adafruit nrf52 boards. They will appear at the bottom of the board list.
 
