@@ -28,3 +28,4 @@ The following additional tools are included:
 
 * Flash Bootloader using a Black Magic Probe
 * Unlock and Erase using a Black Magic Probe
+* Unlock using a Segger J-Link
