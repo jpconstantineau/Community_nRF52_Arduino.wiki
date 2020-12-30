@@ -12,13 +12,13 @@ The Adafruit nRF52 Board support package only includes Adafruit's boards.  Altho
 
 | Maker    | Board | 
 | ----     | ----  |
-| Adafruit | |
-| Adafruit | |
-| jpconstantineau | BlueMicro840 |
-| jpconstantineau | BlueMacro840 |
-| Nordic   | |
-| Nordic   | |
-| Nice Keyboards| nice!nano |
+| Adafruit | [Adafruit Feather nRF52 Bluefruit LE - nRF52832](https://www.adafruit.com/product/3406) |
+| Adafruit | [Adafruit Feather nRF52840 Express](https://www.adafruit.com/product/4062)|
+| jpconstantineau | [BlueMicro840](http://nrf52.jpconstantineau.com/docs/bluemicro840_v1) |
+| jpconstantineau | [BlueMacro840](http://nrf52.jpconstantineau.com/docs/bluemacro840_v1) |
+| Nordic   | [nRF52840 DK (PCA10056)](https://www.nordicsemi.com/Software-and-Tools/Development-Kits/nRF52840-DK) |
+| Nordic   | [nRF52840 Dongle (PCA10059)](https://www.nordicsemi.com/Software-and-tools/Development-Kits/nRF52840-Dongle)|
+| Nice Keyboards| [nice!nano](https://docs.nicekeyboards.com/#/nice!nano/) |
 
 
 
